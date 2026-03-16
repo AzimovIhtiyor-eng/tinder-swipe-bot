@@ -1,0 +1,20 @@
+.pong {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black;
+}
+
+.paddle {
+  width: 10px;
+  height: 100px;
+  background-color: white;
+}
+
+.ball {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: white;
+}
